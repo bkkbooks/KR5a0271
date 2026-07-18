@@ -44,12 +44,12 @@ assets:
   markers:
   - {seq: 1, role: markers, filename: assets/KR5a0271_001.markers.yaml, hash: 'sha256:54bf8214f65de31e46f626841aff80bb6eef40271fb312e5a32dec2ee00b2b43'}
   - {seq: 2, role: markers, filename: assets/KR5a0271_002.markers.yaml, hash: 'sha256:18e695ec46414fd756752778c45bb71ec1363d4637aeec7c2b963aa7de084ded'}
-  - {seq: 3, role: markers, filename: assets/KR5a0271_003.markers.yaml, hash: 'sha256:0281c9575efa0bd60e26c4c0da31f571533886b6a224ad6aebd8791abdd16d9d'}
+  - {seq: 3, role: markers, filename: assets/KR5a0271_003.markers.yaml, hash: 'sha256:a79b9b423af8552c4e646ebda968170ced1058d79f69ad9832f3d86a7f3f4460'}
   - {seq: 4, role: markers, filename: assets/KR5a0271_004.markers.yaml, hash: 'sha256:c3b603ba5a8c27616902f36051b545b9aa9656a3094066e899931b3192a2188f'}
-  - {seq: 5, role: markers, filename: assets/KR5a0271_005.markers.yaml, hash: 'sha256:6b9cb3b55bab3763950c94ecbb7ce277b063b4c45151d06818d73133d3f633f1'}
-  - {seq: 6, role: markers, filename: assets/KR5a0271_006.markers.yaml, hash: 'sha256:af9ff5a441edcd214370633829bd5fa6b7953cb65d339e5fe0c40bed7b9d2068'}
-  - {seq: 7, role: markers, filename: assets/KR5a0271_007.markers.yaml, hash: 'sha256:7cb93b2815a00d5e21c9b0b1ec1db0d08a2b2630a7f4f3046bf9985777dfb6ca'}
-  - {seq: 8, role: markers, filename: assets/KR5a0271_008.markers.yaml, hash: 'sha256:8df2d28c8270a8a404e504dc8da1d2d93fa5dba7e87af427bf7a35d9d5a6463c'}
+  - {seq: 5, role: markers, filename: assets/KR5a0271_005.markers.yaml, hash: 'sha256:9bc7df24d7b89fca45eb14c68ad2f3a50865393109ed215049a2362c29ca4a8e'}
+  - {seq: 6, role: markers, filename: assets/KR5a0271_006.markers.yaml, hash: 'sha256:c392523bc134ce61f264690e599a1984bc7893a7ed229e06fe56c641c2eb15d1'}
+  - {seq: 7, role: markers, filename: assets/KR5a0271_007.markers.yaml, hash: 'sha256:45ef91c2e3df8bb5bb7157ae6324cbdc52e80643fe4727d02562a2394a4cabb0'}
+  - {seq: 8, role: markers, filename: assets/KR5a0271_008.markers.yaml, hash: 'sha256:8959968c71fd85856a11356a3468b16875a7b3191a65a3da0688b5e0e8fd6379'}
 table_of_contents:
 - ref:
     seq: 1
@@ -131,7 +131,7 @@ table_of_contents:
   label: juan 008
   type: section
   level: 1
-hash: sha256:2e95df8ce0ce0e686c50e6da821e6235015940c7b74f9332e4aa878fff0a60ff
+hash: sha256:b4e23afcccabf2480110a8e48559d6e222a5455b363e19bbac5ebaf52f29bc88
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
